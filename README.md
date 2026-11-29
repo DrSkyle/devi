@@ -1,4 +1,6 @@
-# DEVI Pharmacy
+# DEVI Pharmacy (DEMO)
+
+
 
 > The Sovereign, Offline-First, Real-Time Pharmacy Management Platform
 
